@@ -1,0 +1,19 @@
+{
+  "source": "actual ROS messages from running Gazebo",
+  "checks": {
+    "gps": true,
+    "imu": true,
+    "lidar": true,
+    "camera": true,
+    "camera_info": true
+  },
+  "topics": {
+    "gps": "/wamv/sensors/gps/gps/fix",
+    "imu": "/wamv/sensors/imu/imu/data",
+    "lidar": "/wamv/sensors/lidars/lidar_wamv_sensor/scan",
+    "camera": "/wamv/sensors/cameras/front_left_camera_sensor/image_raw",
+    "camera_info": "/wamv/sensors/cameras/front_left_camera_sensor/camera_info",
+    "latitude": 21.30996,
+    "longitude": -157.8901
+  }
+}
