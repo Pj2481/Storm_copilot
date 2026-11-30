@@ -47,6 +47,18 @@ The seed is 42 and the demo clock is September 27, 2022, 12:00 UTC. Cached runs 
 
 After installation, both tabs run with networking disabled. Plotly draws Cartesian longitude/latitude overlays with a plain dark background and hidden axes, using its locally bundled renderer. There are no map tiles, geographic basemap downloads, CDN scripts, geocoding or routing APIs. Both maps are 550 pixels high and start fitted to the Miami-Dade/Broward sample zones and sites; the historical storm track extends outside that local viewport, so zoom out to inspect its full path. Other than optional OpenAI calls, the application has no required runtime network services.
 
+## Autonomous boat (integrated branch)
+
+The **Autonomous Boat** tab dispatches the autonomous rescue boat (`boat_navigation/`) to households marked in the terminal. Targets are converted from the terminal's lat/lon frame into the boat's local ENU grid (`boat_navigation/teammate_adapter.py`), where the boat navigates with simulated raycast LiDAR obstacle avoidance and PID thrust control. The terminal shows live position, heading and status, and records an arrival confirmation for each destination. Mission types: emergency resource delivery, survivor search, and evacuation assistance; after all targets the boat returns to base.
+
+Headless end-to-end demo (no Streamlit needed):
+
+```cmd
+python demo_boat.py --mission resource_delivery
+```
+
+**SIMULATION ONLY:** the boat runs on the planar fallback dynamics, not Gazebo, ROS 2 or a real vessel. Terminal coordinates are scaled isotropically to fit the boat's operating grid, so map distances are schematic. Both original branches (`main`, `autonomous-rescue-boat`) are unchanged.
+
 ## Tests
 
 ```cmd

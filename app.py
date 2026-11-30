@@ -25,7 +25,7 @@ satellite = requested_satellite and satellite_available()
 if requested_satellite and not satellite:
     st.sidebar.info('Satellite imagery unavailable. Using the offline map.')
 
-tab_plan, tab_mission = st.tabs(['Household Plan', 'Robot Mission'])
+tab_plan, tab_mission, tab_boat = st.tabs(['Household Plan', 'Robot Mission', 'Autonomous Boat'])
 with tab_plan:
     addresses = geo.get_demo_addresses()['addresses']
     address = addresses[st.selectbox('Address', range(len(addresses)), format_func=lambda i: addresses[i]['label'])]
@@ -90,3 +90,12 @@ with tab_mission:
             st.success('Mission complete.')
         st.dataframe(pd.DataFrame(sim.route, columns=['order', 'household_id', 'reason']), hide_index=True)
         st.download_button('Download report (Markdown)', sim.report(), 'mission_report.md', 'text/markdown')
+
+with tab_boat:
+    try:
+        from boat_integration_ui import render_boat_tab
+    except ImportError as exc:
+        st.error(f'Boat integration unavailable: {exc}')
+    else:
+        render_boat_tab(address, track, step, satellite)
+
