@@ -1,0 +1,9 @@
+{
+  "evacuate": true,
+  "leave_by": "2022-09-28T06:00:00Z",
+  "shelter": {"name": "placeholder", "lat": 0.0, "lon": 0.0},
+  "go_bag": ["Water (1 gal/person/day)", "Non-perishable food (3-day supply)", "Flashlight and batteries", "First aid kit", "Medications (7-day supply)", "Documents in a waterproof bag", "Phone charger or power bank", "Cash in small bills", "Blankets", "Hand sanitizer and masks"],
+  "home_steps": ["Board windows or close storm shutters", "Secure or bring in outdoor furniture", "Fill bathtubs and containers with water", "Set the refrigerator to its coldest setting", "Unplug small electronics", "Lock doors and windows", "Tell family where you are going", "Photograph rooms for insurance"],
+  "special_considerations": ["Oxygen users: bring portable tanks and backup batteries", "Older adults may need extra time to pack — start early", "Pets must go to a pet-friendly shelter", "Keep medications in original labeled containers", "If mobility is limited, confirm the shelter has accessible entry"],
+  "summary": "SIMULATION: you are in evacuation Zone A. Leave before 6 AM on September 28 to stay ahead of deteriorating conditions, and go to the nearest compatible shelter shown on your map. Pack medications, documents, water and pet supplies, secure your home, and check on neighbors who cannot drive."
+}

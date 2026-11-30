@@ -1,0 +1,13 @@
+id,lat,lon,needs
+HH01,25.77,-80.22,"oxygen,no_car,elderly"
+HH02,25.79,-80.20,"kids,pets"
+HH03,25.75,-80.25,"mobility,oxygen"
+HH04,25.80,-80.18,"elderly,no_car"
+HH05,25.73,-80.24,"pets,special_needs"
+HH06,25.78,-80.26,"kids,elderly,no_car"
+HH07,25.82,-80.21,"oxygen,mobility"
+HH08,25.76,-80.19,"pets,no_car"
+HH09,25.74,-80.23,"elderly,mobility,no_car"
+HH10,25.81,-80.24,"kids,oxygen"
+HH11,25.69,-80.22,"pets,elderly,special_needs"
+HH12,25.83,-80.17,"no_car,mobility"

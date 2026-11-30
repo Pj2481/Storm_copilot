@@ -1,0 +1,9 @@
+{
+  "evacuate": true,
+  "leave_by": "2022-09-28T06:00:00Z",
+  "shelter": {"name": "placeholder", "lat": 0.0, "lon": 0.0},
+  "go_bag": ["Dlo (1 galon pou chak moun pa jou)", "Manje ki pa gate (3 jou)", "Lanp ak pil", "Trous premye èd", "Medikaman (7 jou)", "Dokiman nan yon sache ki pa kite dlo pase", "Chaje telefòn oswa bateri pòtab", "Kash an ti bilèt", "Kouvèti", "Savon aseptik ak mask"],
+  "home_steps": ["Fèmen ak bwa oswa kontvann fenèt yo", "Rentre oswa atache mebil deyò a", "Rempli ben ak rekipyen ak dlo", "Mete frijidè a pi frèt li kapab", "Debranch ti aparèy elektrik yo", "Fèmen pòt ak fenèt ak kle", "Di fanmi w kote w prale", "Pran foto kay la pou asirans"],
+  "special_considerations": ["Moun ki sèvi ak oksijèn: pòte tan pòtab ak bateri sekou", "Granmoun ka bez plis tan — kòmanse bonè", "Bèt dòmestik dwe ale nan yon abri ki aksepte bèt", "Kenbe medikaman nan bidon orijinal yo", "Si deplase difisil pou w, verifye abri a gen antre aksè"],
+  "summary": "SIMILASYON: ou nan zòn evakwasyon A. Soti anvan 6 è nan maten 28 septanm pou ou devan move tan a, ale nan abri ki pi pre ki koresponn sou kat ou a. Pake medikaman, dokiman, dlo ak bagay pou bèt, sekirize kay ou, epi verifye vwazen ki pa gen machin."
+}

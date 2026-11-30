@@ -1,0 +1,9 @@
+{
+  "evacuate": true,
+  "leave_by": "2022-09-28T06:00:00Z",
+  "shelter": {"name": "placeholder", "lat": 0.0, "lon": 0.0},
+  "go_bag": ["Agua (1 galón por persona por día)", "Comida no perecedera (3 días)", "Linterna y pilas", "Botiquín de primeros auxilios", "Medicamentos (7 días)", "Documentos en bolsa impermeable", "Cargador o batería portátil", "Efectivo en billetes pequeños", "Mantas", "Desinfectante y mascarillas"],
+  "home_steps": ["Ponga tablones o cierre las contraventanas", "Guarde o asegure los muebles de exterior", "Llene bañeras y recipientes con agua", "Ponga el refrigerador en el ajuste más frío", "Desenchufe los aparatos pequeños", "Cierre puertas y ventanas con llave", "Avise a su familia adónde va", "Tome fotos de la casa para el seguro"],
+  "special_considerations": ["Usuarios de oxígeno: lleve tanques portátiles y baterías de respaldo", "Las personas mayores pueden necesitar más tiempo — empiecen temprano", "Las mascotas deben ir a un refugio que acepte mascotas", "Conserve los medicamentos en sus envases originales", "Si tiene problemas de movilidad, confirme que el refugio tiene entrada accesible"],
+  "summary": "SIMULACIÓN: usted está en la zona de evacuación A. Salga antes de las 6 AM del 28 de septiembre para adelantar el deterioro del clima y vaya al refugio compatible más cercano mostrado en su mapa. Empaque medicamentos, documentos, agua y suministros para mascotas, asegure su casa y verifique a vecinos sin transporte."
+}

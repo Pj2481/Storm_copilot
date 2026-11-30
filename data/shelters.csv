@@ -1,0 +1,9 @@
+name,lat,lon,pet_friendly,special_needs,capacity
+Miami-Dade County Fairgrounds,25.81,-80.23,True,True,500
+Florida International University Arena,25.76,-80.28,False,True,800
+Miami Carol City Senior High,25.93,-80.23,True,False,300
+McArthur High School,26.09,-80.19,False,False,250
+Pembroke Pines Charter High,26.03,-80.29,True,True,400
+North Miami Beach Senior High,25.91,-80.15,False,True,350
+Dr. Michael M. Krop Senior High,25.95,-80.17,True,False,450
+Southridge Senior High,25.71,-80.25,False,True,320
