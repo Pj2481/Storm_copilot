@@ -15,7 +15,7 @@ def test_zone_key_caption_on_both_tabs():
 def test_ui_plan_mission_and_reset():
     app = AppTest.from_file(str(ROOT / 'app.py'), default_timeout=30).run()
     assert not app.exception
-    assert [t.label for t in app.tabs] == ['Household Plan', 'Robot Mission']
+    assert [t.label for t in app.tabs] == ['Household Plan', 'Robot Mission', 'Autonomous Boat']
     app.button[0].click().run()
     assert not app.exception
     assert any('SIMULATION' in s.value for s in app.success)

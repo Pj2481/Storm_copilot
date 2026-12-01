@@ -35,9 +35,10 @@ def render_boat_tab(address, track, step, satellite):
                'navigator (LiDAR obstacle avoidance) inside the storm environment.')
     households = geo.get_all_households().to_dict('records')
 
+    _MISSION_KEYS = list(MISSION_TYPES)
     mission_type = st.selectbox(
-        'Mission type', list(MISSION_TYPES),
-        format_func=lambda k: MISSION_TYPES[k]['label'])
+        'Mission type', _MISSION_KEYS,
+        format_func=lambda k: MISSION_TYPES[_MISSION_KEYS[k] if isinstance(k, int) else k]['label'])
     selected = st.multiselect(
         'Target households (boat destinations)',
         [h['id'] for h in households], default=[h['id'] for h in households[:3]])
